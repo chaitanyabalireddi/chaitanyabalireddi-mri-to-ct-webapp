@@ -1,0 +1,8 @@
+Data
+.ipynb_checkpoints
+logs
+/.vscode
+/Models/__pycache__
+Checkpoint
+.DS_Store
+.vscode
